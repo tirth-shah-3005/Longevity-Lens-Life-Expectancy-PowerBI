@@ -150,19 +150,23 @@ The dashboard allows users to dynamically filter the analysis by **year and coun
 
 ### Life Expectancy Analysis
 
-![Life Expectancy Analysis](Screenshots/life_expectancy_analysis.png)
+![Life Expectancy Analysis] <img width="1776" height="994" alt="image" src="https://github.com/user-attachments/assets/63b137f5-8d18-49bc-941e-757cabc4005e" />
+
 
 ### Mortality Analysis
 
-![Mortality Analysis](Screenshots/mortality_analysis.png)
+![Mortality Analysis] <img width="1758" height="994" alt="image" src="https://github.com/user-attachments/assets/61877045-2a4f-48eb-80ad-dc374ede8245" />
+
 
 ### Disease Rate Analysis
 
-![Disease Analysis](Screenshots/disease_analysis.png)
+![Disease Analysis] <img width="1784" height="1000" alt="image" src="https://github.com/user-attachments/assets/cf62851b-bb76-4d69-bf6c-3554c856cf3e" />
+
 
 ### Health Indicators
 
-![Health Indicators](Screenshots/health_indicators.png)
+![Health Indicators]<img width="1770" height="996" alt="image" src="https://github.com/user-attachments/assets/d17bb8a1-d84b-4748-8af7-ced630b9142b" />
+
 
 ---
 
@@ -195,16 +199,12 @@ Longevity-Lens-Life-Expectancy-PowerBI/
 │
 ├── 📁 Screenshots/
 │   ├── life_expectancy_analysis.png
-<img width="1792" height="1006" alt="image" src="https://github.com/user-attachments/assets/89322368-b1c1-4fae-8248-16986a58e6c5" />
 
 │   ├── mortality_analysis.png
-<img width="1738" height="1004" alt="image" src="https://github.com/user-attachments/assets/5ac4baf7-55d2-4155-a272-766f808e00c3" />
 
 │   ├── disease_analysis.png
-<img width="1782" height="1004" alt="image" src="https://github.com/user-attachments/assets/db9a0fcb-efa3-41be-a921-12fe178310d9" />
 
 │   └── health_indicators.png
-<img width="1778" height="1012" alt="image" src="https://github.com/user-attachments/assets/c4feb890-4401-4b0a-9a5e-28d45379e0f4" />
 
 ├── 📄 README.md
 └── 📄 LICENSE
